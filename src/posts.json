@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Welcome to the Simple Blog",
+    "author": "Admin",
+    "date": "2025-11-24",
+    "content": "This is the first post of the simple blog front-end. It demonstrates fetching posts, rendering a list, and viewing a single post in full. The project uses React functional components and hooks like useState and useEffect. Enjoy building!"
+  },
+  {
+    "id": 2,
+    "title": "Using Hooks in React",
+    "author": "Jane Doe",
+    "date": "2025-10-11",
+    "content": "Hooks such as useState and useEffect let you manage state and side effects in functional components. They simplify component logic and make code easier to test. This post gives an overview and some examples of using hooks effectively in small projects."
+  },
+  {
+    "id": 3,
+    "title": "Styling the Blog",
+    "author": "John Smith",
+    "date": "2025-09-02",
+    "content": "Styling can be simple and still look great. Use CSS flexbox for layout and media queries for responsiveness. Keep styles modular and component-scoped when possible. In this app, we use one stylesheet with clear class names for simplicity."
+  }
+]
